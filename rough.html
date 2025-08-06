@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Slow Slide Animation</title>
+  <style>
+    .box {
+      width: 100px;
+      height: 100px;
+      background-color: dodgerblue;
+      position: relative;
+      animation: slideRight 5s ease-in-out infinite;
+    }
+
+    @keyframes slideRight {
+      0%   { left: 0; }
+      50%  { left: 300px; }
+      100% { left: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box"></div>
+
+</body>
+</html>

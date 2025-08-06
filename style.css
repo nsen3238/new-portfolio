@@ -1,0 +1,348 @@
+* {
+    padding: 0;
+    margin: 0%;
+    box-sizing: border-box;
+    /* border: 2px solid red; */
+    font-family: Arial, Helvetica, sans-serif;
+    /* border: 1px solid red; */
+}
+
+.main {
+    /* background-image: url(./img/cherrydeck-rMILC1PIwM0-unsplash.jpg); */
+    background-position: center;
+    background-size: cover;
+    height: 100%;
+
+}
+
+.navbar-collapse {
+    /* padding-left: 100px; */
+    display: flex;
+    justify-content: center;
+}
+
+.nav-link {
+    font-weight: bold;
+}
+
+
+.nav-link:hover {
+    background-color: rgba(2, 7, 58, 0.9) !important;
+    color: white !important;
+
+    border-radius: 5px;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(247, 242, 242);
+    height: 100%;
+    padding: 130px 120px 130px 120px;
+    /* margin: 100px 0px; */
+
+}
+
+.about-me {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: white;
+    height: 100%;
+    padding: 50px 150px;
+}
+
+.skills {
+    background: linear-gradient(1deg, rgba(0, 0, 0, 1) 9%, rgba(38, 14, 194, 1) 50%, rgba(0, 0, 0, 1) 91%);
+    padding-bottom: 10px;
+
+}
+
+.skill-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 20px 150px;
+    padding: 30px;
+    border: 1px solid rgba(245, 245, 245, 0.3);
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+    overflow-x: hidden;
+
+}
+
+.skill {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 19%;
+    height: 200px;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    background-color: white;
+    margin: 10px;
+    /* padding: 50px; */
+    border-radius: 20px;
+    animation-name: rayan;
+    animation-duration: 5s;
+    animation-timing-function: ease-in-out;
+    /* animation-direction:alternate; */
+    animation-iteration-count: infinite;
+    position: relative;
+
+}
+
+/* @keyframes rayan {
+    0% {
+        transform: translateX(0%);
+    }
+
+   100% {
+        transform: translateX(-100%);
+    }
+} */
+
+
+.skill:hover {
+    transform: scale(1.1);
+    /* Zoom in */
+    transform: rotate(5deg);
+    /* Rotate */
+    transform: translateY(-5px);
+    color: rgba(2, 7, 58, 0.9);
+    /* text-decoration: underline; */
+    /* Move up */
+
+}
+
+.skil {
+    width: 75px;
+    height: 80px;
+}
+
+form {
+    background-color: white;
+    padding-top: 30px !important;
+    border-radius: 10px;
+}
+
+form div {
+    border-radius: 5px;
+}
+
+form button {
+    border: 1px solid grey;
+    border-radius: 5px;
+
+}
+
+.btn:hover {
+    color: yellow !important;
+}
+
+.flink a:hover {
+
+    color: gold !important;
+}
+
+.flink svg:hover {
+
+    color: gold !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width:950px) {
+    .hero p {
+        font-size: 16px !important;
+    }
+
+    .hero h1 {
+        font-size: 38px !important;
+    }
+
+    .about-me {
+        flex-direction: column;
+        padding: 10px 20px;
+    }
+
+    .img-wrapper {
+        width: 100%;
+    }
+
+    .txt-wrapper {
+        padding: 0px;
+        width: 100%;
+    }
+
+    .skill-wrapper {
+        flex-direction: column;
+    }
+
+    .skill {
+        width: 50%;
+    }
+
+    .img-frm {
+        flex-direction: column;
+        padding: 10px 50px !important;
+    }
+
+    .img-frm img {
+        width: 80% !important;
+    }
+
+    .img-frm form {
+        width: 80% !important;
+    }
+
+    .card-wrap-short {
+        flex-direction: column !important;
+    }
+
+    .card-short {
+        width: 100% !important;
+
+    }
+
+    .a-bot {
+        margin-bottom: 20px;
+    }
+
+    .r-top {
+        margin-top: 20px;
+    }
+}
+
+@media (max-width:850px) {
+    .hero img {
+        width: 45%;
+    }
+}
+
+@media (max-width:740px) {
+    .hero {
+        flex-direction: column;
+    }
+
+    .her-tx {
+        width: 100% !important;
+    }
+
+    .hero img {
+        width: 50%;
+    }
+
+    .her-btn {
+        font-size: 14px !important;
+        padding: 5px 10px !important;
+    }
+
+    .img-wrapper {
+        width: 100% !important;
+    }
+
+    .txt-wrapper {
+        width: 100% !important;
+    }
+
+    .skill-wrapper {
+        margin: 10px 100px;
+    }
+
+    .skill {
+        width: 70%;
+    }
+
+    .project-heading h1 {
+        font-size: 16px !important;
+    }
+
+    .project-heading h1 p {
+        font-size: 32px !important;
+    }
+
+    .project-heading p {
+        font-size: 16px !important;
+    }
+}
+
+@media (max-width:650px) {
+    .skill {
+        width: 90%;
+    }
+
+}
+
+@media (max-width:550px) {
+    .hero img {
+        width: 80%;
+    }
+
+    .her-tx {
+        width: 100%;
+    }
+
+    .hero p {
+        padding: 10px !important;
+        font-size: 12px;
+    }
+
+    .skill-wrapper {
+        margin: 10px 30px;
+    }
+
+    .skill {
+        width: 100%;
+    }
+}
+
+@media (max-width:440px) {
+    .hero {
+        padding: 20px 40px;
+    }
+
+    .hero h1 {
+        font-size: 22px !important;
+    }
+
+    .hero p {
+        font-size: 12px !important;
+    }
+
+    .project-heading h1 {
+        padding: 70px 20px 0px 20px !important;
+    }
+
+    .project-heading p {
+        padding: 10px !important;
+    }
+
+    .project-heading h1 p {
+        font-size: 18px !important;
+    }
+
+
+
+}
+
+
+@media (max-width:350px) {
+    .skill-wrapper {
+        margin: 10px;
+        /* padding: 10px !important; */
+    }
+}
